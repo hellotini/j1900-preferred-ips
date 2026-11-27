@@ -1,0 +1,25 @@
+﻿endpoint,tested_utc,median_ms,worst_ms,http_passed,continuous_passed,reused_connections,sources
+104.18.34.11:443,2026-11-27T11:37:30.933Z,1180,1486,6,27,25,https://raw.githubusercontent.com/LancelotRar/best-cf-ips/refs/heads/main/best-cf-ip-scanned-top400.txt
+43.156.39.15:443,2026-11-27T11:37:30.933Z,1600,3377,6,27,25,https://bestcf.pages.dev/tiancheng2/all.txt | https://raw.githubusercontent.com/svip-s/cloudflare_ip/refs/heads/main/best_ips.txt
+194.36.24.9:443,2026-11-27T11:37:30.933Z,1636,3272,6,27,25,https://bestcf.pages.dev/tiancheng2/all.txt | https://raw.githubusercontent.com/svip-s/cloudflare_ip/refs/heads/main/best_ips.txt
+104.17.155.243:443,2026-11-27T11:37:30.933Z,1930,2873,6,27,25,https://bestcf.pages.dev/vvhan/ipv4.txt
+8.222.193.153:443,2026-11-27T11:37:30.933Z,1938,2865,6,27,25,https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ubest_ips.txt
+172.64.79.243:2096,2026-11-27T11:37:30.933Z,1942,6024,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+172.66.198.120:2096,2026-11-27T11:37:30.933Z,1954,2644,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+172.64.79.243:8443,2026-11-27T11:37:30.933Z,2045,3631,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+172.66.132.53:2053,2026-11-27T11:37:30.933Z,2046,4618,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+38.244.60.197:443,2026-11-27T11:37:30.933Z,2063,3245,6,27,25,https://bestcf.pages.dev/tiancheng2/all.txt
+139.84.222.158:443,2026-11-27T11:37:30.933Z,2342,4445,6,27,25,https://raw.githubusercontent.com/svip-s/cloudflare_ip/refs/heads/main/best_ips.txt
+172.67.158.192:443,2026-11-27T11:37:30.933Z,2456,3479,6,27,25,https://bestcf.pages.dev/nirevil/ipv4.txt
+172.66.208.122:2087,2026-11-27T11:37:30.933Z,2554,4703,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+162.159.237.106:2053,2026-11-27T11:37:30.933Z,2558,2964,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+162.159.237.106:2087,2026-11-27T11:37:30.933Z,2646,4620,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+172.66.132.53:2087,2026-11-27T11:37:30.933Z,2660,4811,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+172.66.198.120:2053,2026-11-27T11:37:30.933Z,2748,7984,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+172.66.208.4:2053,2026-11-27T11:37:30.933Z,2752,6960,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+46.8.68.20:8443,2026-11-27T11:37:30.933Z,2762,4589,6,27,25,https://bestcf.pages.dev/lzj/all.txt
+172.64.79.243:2053,2026-11-27T11:37:30.933Z,2864,3876,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+172.66.208.4:8443,2026-11-27T11:37:30.933Z,3668,5220,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+83.147.252.197:8443,2026-11-27T11:37:30.933Z,4297,5474,6,27,25,https://bestcf.pages.dev/lzj/all.txt
+172.66.208.4:2087,2026-11-27T11:37:30.933Z,4631,7779,6,27,25,https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt
+123.111.169.70:8443,2026-11-27T11:37:30.933Z,5689,6961,6,27,25,https://bestcf.pages.dev/tiancheng/all.txt

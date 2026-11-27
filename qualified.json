@@ -1,0 +1,340 @@
+[
+  {
+    "endpoint": "104.18.34.11:443",
+    "ip": "104.18.34.11",
+    "port": 443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 1180,
+    "worst_ms": 1486,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/refs/heads/main/best-cf-ip-scanned-top400.txt"
+    ]
+  },
+  {
+    "endpoint": "43.156.39.15:443",
+    "ip": "43.156.39.15",
+    "port": 443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 1600,
+    "worst_ms": 3377,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://bestcf.pages.dev/tiancheng2/all.txt",
+      "https://raw.githubusercontent.com/svip-s/cloudflare_ip/refs/heads/main/best_ips.txt"
+    ]
+  },
+  {
+    "endpoint": "194.36.24.9:443",
+    "ip": "194.36.24.9",
+    "port": 443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 1636,
+    "worst_ms": 3272,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://bestcf.pages.dev/tiancheng2/all.txt",
+      "https://raw.githubusercontent.com/svip-s/cloudflare_ip/refs/heads/main/best_ips.txt"
+    ]
+  },
+  {
+    "endpoint": "104.17.155.243:443",
+    "ip": "104.17.155.243",
+    "port": 443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 1930,
+    "worst_ms": 2873,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://bestcf.pages.dev/vvhan/ipv4.txt"
+    ]
+  },
+  {
+    "endpoint": "8.222.193.153:443",
+    "ip": "8.222.193.153",
+    "port": 443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 1938,
+    "worst_ms": 2865,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ubest_ips.txt"
+    ]
+  },
+  {
+    "endpoint": "172.64.79.243:2096",
+    "ip": "172.64.79.243",
+    "port": 2096,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 1942,
+    "worst_ms": 6024,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "172.66.198.120:2096",
+    "ip": "172.66.198.120",
+    "port": 2096,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 1954,
+    "worst_ms": 2644,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "172.64.79.243:8443",
+    "ip": "172.64.79.243",
+    "port": 8443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2045,
+    "worst_ms": 3631,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "172.66.132.53:2053",
+    "ip": "172.66.132.53",
+    "port": 2053,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2046,
+    "worst_ms": 4618,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "38.244.60.197:443",
+    "ip": "38.244.60.197",
+    "port": 443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2063,
+    "worst_ms": 3245,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://bestcf.pages.dev/tiancheng2/all.txt"
+    ]
+  },
+  {
+    "endpoint": "139.84.222.158:443",
+    "ip": "139.84.222.158",
+    "port": 443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2342,
+    "worst_ms": 4445,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/svip-s/cloudflare_ip/refs/heads/main/best_ips.txt"
+    ]
+  },
+  {
+    "endpoint": "172.67.158.192:443",
+    "ip": "172.67.158.192",
+    "port": 443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2456,
+    "worst_ms": 3479,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://bestcf.pages.dev/nirevil/ipv4.txt"
+    ]
+  },
+  {
+    "endpoint": "172.66.208.122:2087",
+    "ip": "172.66.208.122",
+    "port": 2087,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2554,
+    "worst_ms": 4703,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "162.159.237.106:2053",
+    "ip": "162.159.237.106",
+    "port": 2053,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2558,
+    "worst_ms": 2964,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "162.159.237.106:2087",
+    "ip": "162.159.237.106",
+    "port": 2087,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2646,
+    "worst_ms": 4620,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "172.66.132.53:2087",
+    "ip": "172.66.132.53",
+    "port": 2087,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2660,
+    "worst_ms": 4811,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "172.66.198.120:2053",
+    "ip": "172.66.198.120",
+    "port": 2053,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2748,
+    "worst_ms": 7984,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "172.66.208.4:2053",
+    "ip": "172.66.208.4",
+    "port": 2053,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2752,
+    "worst_ms": 6960,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "46.8.68.20:8443",
+    "ip": "46.8.68.20",
+    "port": 8443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2762,
+    "worst_ms": 4589,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://bestcf.pages.dev/lzj/all.txt"
+    ]
+  },
+  {
+    "endpoint": "172.64.79.243:2053",
+    "ip": "172.64.79.243",
+    "port": 2053,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 2864,
+    "worst_ms": 3876,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "172.66.208.4:8443",
+    "ip": "172.66.208.4",
+    "port": 8443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 3668,
+    "worst_ms": 5220,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "83.147.252.197:8443",
+    "ip": "83.147.252.197",
+    "port": 8443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 4297,
+    "worst_ms": 5474,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://bestcf.pages.dev/lzj/all.txt"
+    ]
+  },
+  {
+    "endpoint": "172.66.208.4:2087",
+    "ip": "172.66.208.4",
+    "port": 2087,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 4631,
+    "worst_ms": 7779,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"
+    ]
+  },
+  {
+    "endpoint": "123.111.169.70:8443",
+    "ip": "123.111.169.70",
+    "port": 8443,
+    "tested_utc": "2026-11-27T11:37:30.933Z",
+    "median_ms": 5689,
+    "worst_ms": 6961,
+    "http_passed": 6,
+    "continuous_passed": 27,
+    "reused_connections": 25,
+    "sources": [
+      "https://bestcf.pages.dev/tiancheng/all.txt"
+    ]
+  }
+]
