@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-27T12:41:56.373360+00:00",
+  "generated_utc": "2026-11-27T13:15:36.409740+00:00",
   "qualified_endpoints": 24,
   "distinct_ipv4": 17,
   "measurement_location": "User J1900 local network",
@@ -16,7 +16,10 @@
   "periodic_testing": false,
   "each_node_has_its_own_test_timestamp": true,
   "inventory_only_not_scheduled": 20791,
-  "inventory_domains_not_resolved": 68058,
+  "inventory_unmeasured_ipv4_endpoints": 20800,
+  "inventory_raw_domain_names": 68058,
+  "inventory_domains_without_dns_attempt": 68045,
+  "inventory_domains_without_recorded_ipv4": 68045,
   "collected_source_count": 87,
   "curated_catalog_endpoints": 2218,
   "scope": "IPv4 TLS entrances for one existing EdgeTunnel deployment. This is not a complete proxy subscription, an exit-IP list, a speed guarantee or Google-account reputation certification. No continuous scanner or scheduled GitHub Action."
